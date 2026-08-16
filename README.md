@@ -13,7 +13,7 @@ This project demonstrates a Business Analyst / Data Governance approach to custo
 - Excel
 - SQL
 - GitHub
-- Optional: Power BI
+- Power B: Working
 
 ## Purpose
 All data in this repository is synthetic and created for portfolio/learning purposes. It contains intentionally introduced data-quality issues such as missing values, duplicates, invalid values, inconsistent formatting, and invalid business statuses.
